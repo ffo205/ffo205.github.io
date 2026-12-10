@@ -3,577 +3,173 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Francesca O'Hop - EDITOR - WRITER - FILMMAKER</title>
-    <meta name="description" content="EDITOR - WRITER - FILMMAKER">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="static/css/style.css">
+    <title>Francesca O'Hop | Editor, writer and filmmaker in New York</title>
+    <meta name="description" content="Francesca O'Hop is a New York editor, writer and filmmaker. Video editing for brands and creators, websites for small businesses, and family films.">
+    <link rel="canonical" href="https://francescaohop.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Francesca O'Hop | Editor, writer and filmmaker in New York">
+    <meta property="og:description" content="Video editing for brands and creators, websites for small businesses, and family films.">
+    <meta property="og:url" content="https://francescaohop.com/">
+    <meta property="og:image" content="https://francescaohop.com/static/images/portfolio/spiral.jpg">
+    <link rel="preload" href="static/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="static/css/site.css">
+    <link rel="stylesheet" href="static/css/site-motion.css">
     <link rel="apple-touch-icon" sizes="180x180" href="static/favicon/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="static/favicon/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="static/favicon/favicon-16x16.png">
     <link rel="manifest" href="static/favicon/site.webmanifest">
     <link rel="shortcut icon" href="static/favicon/favicon.ico">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Person","name":"Francesca O'Hop","url":"https://francescaohop.com/","jobTitle":"Editor, writer and filmmaker","address":{"@type":"PostalAddress","addressLocality":"New York","addressRegion":"NY"},"sameAs":["https://www.instagram.com/francesca_st_genev13ve/","https://www.tiktok.com/@francesca_st_genev13ve"]}
+    </script>
 </head>
-<body data-theme="light" data-menu="fixed" class="page-home">
-    <!-- Film Loading Screen -->
-    <div id="film-loader" class="film-loader">
-        <div class="film-loader__content">
-            <div class="film-countdown">
-                <div class="countdown-circle">
-                    <svg viewBox="0 0 200 200" class="countdown-svg">
-                        <circle cx="100" cy="100" r="90" class="countdown-track"></circle>
-                        <circle cx="100" cy="100" r="90" class="countdown-progress"></circle>
-                    </svg>
-                    <div class="countdown-number">3</div>
-                </div>
-            </div>
-            <div class="film-grain"></div>
-            <div class="film-vignette"></div>
+<body class="t-main">
+<script>try{var _k='fo_seen';if(sessionStorage.getItem(_k))document.documentElement.className+=' seen';else sessionStorage.setItem(_k,'1')}catch(e){}
+(function(){function skip(){document.documentElement.className+=' seen'}addEventListener('pointerdown',skip,{once:true});addEventListener('keydown',skip,{once:true})})();</script>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="splash dk" aria-hidden="true">
+    <div class="sp-mask"><div class="sp-name">Francesca O'Hop</div></div>
+    <div class="sp-tc"></div>
+</div>
+<div class="prog" aria-hidden="true"></div>
+<div class="dock dk"><a class="pill" href="#contact">Start a project</a></div>
+
+<header class="hdr dk">
+    <div class="hdr-in">
+        <a class="brand" href="index.html">Francesca O'Hop</a>
+        <nav class="nav" aria-label="Main">
+            <a href="video.html">Video</a>
+            <a href="web.html">Websites</a>
+            <a href="family.html">Family films</a>
+            <a href="#work">Work</a>
+            <a href="#contact">Contact</a>
+            <a class="nav-cta" href="#contact">Start a project</a>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+<section class="mhero dk" aria-labelledby="top">
+    <div class="herobg" style="background-image:url(static/images/background.jpg)">
+        <video autoplay muted loop playsinline preload="metadata" poster="static/images/background.jpg" aria-hidden="true" tabindex="-1">
+            <source src="static/images/background-480p.mp4" type="video/mp4">
+        </video>
+    </div>
+    <div class="shade"></div>
+    <div class="txt away">
+        <h1 id="top" class="in1">Francesca O'Hop</h1>
+        <p class="sub in2">Editor, writer and filmmaker in New York.</p>
+        <div class="row-btns in3">
+            <a class="pill" href="#work">Watch the reel</a>
+            <a class="lnk" href="#doors">See what I do</a>
         </div>
     </div>
+</section>
 
-    <!-- Loader -->
-    <div id="loaded"></div>
-
-    <!-- Navigation Header -->
-    <header class="main-header js-main-header auto-hide-header menu-center" data-blur="on">
-        <div class="main-header__layout">
-            <div class="main-header__inner">
-                <div class="main-header__logo">
-                    <div class="logo-dark">
-                        <a href="#home">
-                            <img src="static/images/logos/logos-with-background.jpg" alt="Francesca O'Hop">
-                        </a>
-                    </div>
-                    <div class="logo-light">
-                        <a href="#home">
-                            <img src="static/images/logos/logos-with-background-white.jpg" alt="Francesca O'Hop">
-                        </a>
-                    </div>
-                </div>
-                
-                <nav class="main-header__nav js-main-header__nav main-header__default">
-                    <ul class="navbar-nav">
-                        <li class="menu-item current-menu-item"><a href="#home">Home</a></li>
-                        <li class="menu-item"><a href="cv.html">CV</a></li>
-                        <li class="menu-item"><a href="editor-services.html">Editor Services</a></li>
-                        <li class="menu-item"><a href="contact.html">Contact</a></li>
-                    </ul>
-                </nav>
-
-                <div class="main-header--widgets">
-                    <div class="ms_theme_mode">
-                        <div class="ms_tm--inner">
-                            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
-                                <svg class="sun-and-moon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24">
-                                    <mask class="moon" id="moon-mask">
-                                        <rect x="0" y="0" width="100%" height="100%" fill="white"></rect>
-                                        <circle cx="18" cy="8" r="8" fill="black"></circle>
-                                    </mask>
-                                    <circle class="sun" cx="12" cy="12" r="6" mask="url(#moon-mask)" fill="currentColor"></circle>
-                                    <g class="sun-beams" stroke="currentColor">
-                                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                                    </g>
-                                </svg>
-                            </button>
-                        </div>
-                    </div>
-
-                    <button class="main-header__nav-trigger js-main-header__nav-trigger" aria-label="Toggle menu">
-                        <i class="main-header__nav-trigger-icon"></i>
-                    </button>
-                </div>
+<section class="scene band dk">
+    <div class="stage">
+        <div class="txtcol">
+            <div class="capwrap">
+                <div class="cap"><div class="tm"><h2 class="ct t3a">I cut stories until they feel inevitable.</h2></div><p class="cb b3a">Credits include Say Yes To The Dress, Gold Rush: The Dirt and Closer to Truth.</p><a class="cl l3a" href="video.html">See video editing</a></div>
+                <div class="cap"><div class="tm"><h2 class="ct t3b">I build the websites that carry them.</h2></div><p class="cb b3b">One person from the first call to launch, and the same person when something breaks.</p><a class="cl l3b" href="web.html">See websites</a></div>
+                <div class="cap"><div class="tm"><h2 class="ct t3c">I make films for the people you love.</h2></div><p class="cb b3c">The footage already exists. I give it a story.</p><a class="cl l3c" href="family.html">See family films</a></div>
             </div>
+            <div class="sline"><div class="sfill"></div></div>
         </div>
-    </header>
-
-    <!-- Main Content -->
-    <main class="ms-main">
-        <div class="ms-page-content">
-            <!-- Hero Section with Video Background -->
-            <section class="hero-section" id="home">
-                <div class="hero-video-container">
-                    <video class="hero-video" autoplay muted loop playsinline poster="static/images/background.jpg">
-                        <!-- Mobile Video (First priority for small screens) -->
-                        <source src="static/images/background-480p.mp4" type="video/mp4" media="(max-width: 768px)">
-                        
-                        <!-- Desktop Video (Fallback for larger screens) -->
-                        <source src="static/images/background-720p.mp4" type="video/mp4">
-                    </video>
-                    <div class="hero-overlay"></div>
-                </div>
-                
-                <div class="hero-content">
-                    <div class="marquee-text-wrapper">
-                        <div class="ms-tt-wrap">
-                            <ul class="ms-tt" aria-hidden="true">
-                                <li class="ms-tt__text">Francesca <span>•</span> Florentyna <span>•</span> O'Hop <span>•</span>&nbsp;&nbsp;</li>
-                                <li class="ms-tt__text">Francesca <span>•</span> Florentyna <span>•</span> O'Hop <span>•</span>&nbsp;&nbsp;</li>
-                                <li class="ms-tt__text">Francesca <span>•</span> Florentyna <span>•</span> O'Hop <span>•</span>&nbsp;&nbsp;</li>
-                                <li class="ms-tt__text">Francesca <span>•</span> Florentyna <span>•</span> O'Hop <span>•</span>&nbsp;&nbsp;</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Awards Slider Section -->
-            <section class="awards-slider-section">
-                <div class="awards-slider">
-                    <div class="awards-track" aria-hidden="true">
-                        <div class="award-badge"><img src="static/images/awards/Winner-Los-Angeles-Film-Awards-2022.png" alt="Winner - Los Angeles Film Awards - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Festigious-Los-Angeles-Monthly-Film-Competition-2022.png" alt="Winner - Festigious Los Angeles - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Open-Window-International-Film-Challenge-2022.png" alt="Winner - Open Window International Film Challenge - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-C-L-I-M-A-X-2022.png" alt="Winner - CLIMAX - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-International-World-Film-Awards-2022.png" alt="Winner - International World Film Awards - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Art-Blocks-International-Film-Festival-2022.png" alt="Winner - Art Blocks International Film Festival - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-SENSEI-FilmFest-2022.png" alt="Winner - SENSEI FilmFest - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-New-York-Cinematography-AWARDS-NYCA-2023.png" alt="Winner - New York Cinematography AWARDS - 2023"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Cult-Critic-Movie-Awards-2022.png" alt="Winner - Cult Critic Movie Awards - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-World-Film-Carnival-Singapore-2022.png" alt="Winner - World Film Carnival - Singapore - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Tagore-International-Film-Festival-2022.png" alt="Winner - Tagore International Film Festival - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Florence-Film-Awards-2022.png" alt="Winner - Florence Film Awards - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Krimson-Horyzon-International-Film-Festival-2022.png" alt="Winner - Krimson Horyzon International Film Festival - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Oniros-Film-Awards-New-York-2022-1.png" alt="Winner - Oniros Film Awards - New York - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-FilmHaus-2023.png" alt="Winner - FilmHaus - 2023"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Big-Apple-Film-Festival-and-Screenplay-Competition-2024.png" alt="Winner - Big Apple Film Festival - 2024"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-F-A-R-O-Concurso-de-Cinema-Mediterrneo-e-Mundial-2024.png" alt="Winner - FARO - 2024"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-YETI-FilmFest-2024.png" alt="Winner - YETI FilmFest - 2024"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-LA-Under-the-Stars-Film-Festival-2022.png" alt="Winner - LA Under the Stars Film Festival - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Chicago-Indie-Film-Awards-2021.png" alt="Winner - Chicago Indie Film Awards - 2021"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-World-Film-Carnival-Singapore-2021.png" alt="Winner - World Film Carnival - Singapore - 2021"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Feel-The-Reel-International-Film-Festival-2021.png" alt="Winner - Feel The Reel International Film Festival - 2021"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Tagore-International-Film-Festival-2021.png" alt="Winner - Tagore International Film Festival - 2021"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-LWIFF-Lonely-Wolf-2022.png" alt="Winner - LWIFF Lonely Wolf - 2022"></div>
-                        
-                        <!-- Duplicate set 2 -->
-                        <div class="award-badge"><img src="static/images/awards/Winner-Los-Angeles-Film-Awards-2022.png" alt="Winner - Los Angeles Film Awards - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Festigious-Los-Angeles-Monthly-Film-Competition-2022.png" alt="Winner - Festigious Los Angeles - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Open-Window-International-Film-Challenge-2022.png" alt="Winner - Open Window International Film Challenge - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-C-L-I-M-A-X-2022.png" alt="Winner - CLIMAX - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-International-World-Film-Awards-2022.png" alt="Winner - International World Film Awards - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Art-Blocks-International-Film-Festival-2022.png" alt="Winner - Art Blocks International Film Festival - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-SENSEI-FilmFest-2022.png" alt="Winner - SENSEI FilmFest - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-New-York-Cinematography-AWARDS-NYCA-2023.png" alt="Winner - New York Cinematography AWARDS - 2023"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Cult-Critic-Movie-Awards-2022.png" alt="Winner - Cult Critic Movie Awards - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-World-Film-Carnival-Singapore-2022.png" alt="Winner - World Film Carnival - Singapore - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Tagore-International-Film-Festival-2022.png" alt="Winner - Tagore International Film Festival - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Florence-Film-Awards-2022.png" alt="Winner - Florence Film Awards - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Krimson-Horyzon-International-Film-Festival-2022.png" alt="Winner - Krimson Horyzon International Film Festival - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Oniros-Film-Awards-New-York-2022-1.png" alt="Winner - Oniros Film Awards - New York - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-FilmHaus-2023.png" alt="Winner - FilmHaus - 2023"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Big-Apple-Film-Festival-and-Screenplay-Competition-2024.png" alt="Winner - Big Apple Film Festival - 2024"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-F-A-R-O-Concurso-de-Cinema-Mediterrneo-e-Mundial-2024.png" alt="Winner - FARO - 2024"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-YETI-FilmFest-2024.png" alt="Winner - YETI FilmFest - 2024"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-LA-Under-the-Stars-Film-Festival-2022.png" alt="Winner - LA Under the Stars Film Festival - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Chicago-Indie-Film-Awards-2021.png" alt="Winner - Chicago Indie Film Awards - 2021"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-World-Film-Carnival-Singapore-2021.png" alt="Winner - World Film Carnival - Singapore - 2021"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Feel-The-Reel-International-Film-Festival-2021.png" alt="Winner - Feel The Reel International Film Festival - 2021"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Tagore-International-Film-Festival-2021.png" alt="Winner - Tagore International Film Festival - 2021"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-LWIFF-Lonely-Wolf-2022.png" alt="Winner - LWIFF Lonely Wolf - 2022"></div>
-                        
-                        <!-- Duplicate set 3 -->
-                        <div class="award-badge"><img src="static/images/awards/Winner-Los-Angeles-Film-Awards-2022.png" alt="Winner - Los Angeles Film Awards - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Festigious-Los-Angeles-Monthly-Film-Competition-2022.png" alt="Winner - Festigious Los Angeles - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Open-Window-International-Film-Challenge-2022.png" alt="Winner - Open Window International Film Challenge - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-C-L-I-M-A-X-2022.png" alt="Winner - CLIMAX - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-International-World-Film-Awards-2022.png" alt="Winner - International World Film Awards - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Art-Blocks-International-Film-Festival-2022.png" alt="Winner - Art Blocks International Film Festival - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-SENSEI-FilmFest-2022.png" alt="Winner - SENSEI FilmFest - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-New-York-Cinematography-AWARDS-NYCA-2023.png" alt="Winner - New York Cinematography AWARDS - 2023"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Cult-Critic-Movie-Awards-2022.png" alt="Winner - Cult Critic Movie Awards - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-World-Film-Carnival-Singapore-2022.png" alt="Winner - World Film Carnival - Singapore - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Tagore-International-Film-Festival-2022.png" alt="Winner - Tagore International Film Festival - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Florence-Film-Awards-2022.png" alt="Winner - Florence Film Awards - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Krimson-Horyzon-International-Film-Festival-2022.png" alt="Winner - Krimson Horyzon International Film Festival - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Oniros-Film-Awards-New-York-2022-1.png" alt="Winner - Oniros Film Awards - New York - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-FilmHaus-2023.png" alt="Winner - FilmHaus - 2023"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Big-Apple-Film-Festival-and-Screenplay-Competition-2024.png" alt="Winner - Big Apple Film Festival - 2024"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-F-A-R-O-Concurso-de-Cinema-Mediterrneo-e-Mundial-2024.png" alt="Winner - FARO - 2024"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-YETI-FilmFest-2024.png" alt="Winner - YETI FilmFest - 2024"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-LA-Under-the-Stars-Film-Festival-2022.png" alt="Winner - LA Under the Stars Film Festival - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Chicago-Indie-Film-Awards-2021.png" alt="Winner - Chicago Indie Film Awards - 2021"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-World-Film-Carnival-Singapore-2021.png" alt="Winner - World Film Carnival - Singapore - 2021"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Feel-The-Reel-International-Film-Festival-2021.png" alt="Winner - Feel The Reel International Film Festival - 2021"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Tagore-International-Film-Festival-2021.png" alt="Winner - Tagore International Film Festival - 2021"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-LWIFF-Lonely-Wolf-2022.png" alt="Winner - LWIFF Lonely Wolf - 2022"></div>
-                        
-                        <!-- Duplicate set 4 -->
-                        <div class="award-badge"><img src="static/images/awards/Winner-Los-Angeles-Film-Awards-2022.png" alt="Winner - Los Angeles Film Awards - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Festigious-Los-Angeles-Monthly-Film-Competition-2022.png" alt="Winner - Festigious Los Angeles - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Open-Window-International-Film-Challenge-2022.png" alt="Winner - Open Window International Film Challenge - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-C-L-I-M-A-X-2022.png" alt="Winner - CLIMAX - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-International-World-Film-Awards-2022.png" alt="Winner - International World Film Awards - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Art-Blocks-International-Film-Festival-2022.png" alt="Winner - Art Blocks International Film Festival - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-SENSEI-FilmFest-2022.png" alt="Winner - SENSEI FilmFest - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-New-York-Cinematography-AWARDS-NYCA-2023.png" alt="Winner - New York Cinematography AWARDS - 2023"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Cult-Critic-Movie-Awards-2022.png" alt="Winner - Cult Critic Movie Awards - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-World-Film-Carnival-Singapore-2022.png" alt="Winner - World Film Carnival - Singapore - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Tagore-International-Film-Festival-2022.png" alt="Winner - Tagore International Film Festival - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Florence-Film-Awards-2022.png" alt="Winner - Florence Film Awards - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Krimson-Horyzon-International-Film-Festival-2022.png" alt="Winner - Krimson Horyzon International Film Festival - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Oniros-Film-Awards-New-York-2022-1.png" alt="Winner - Oniros Film Awards - New York - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-FilmHaus-2023.png" alt="Winner - FilmHaus - 2023"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Big-Apple-Film-Festival-and-Screenplay-Competition-2024.png" alt="Winner - Big Apple Film Festival - 2024"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-F-A-R-O-Concurso-de-Cinema-Mediterrneo-e-Mundial-2024.png" alt="Winner - FARO - 2024"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-YETI-FilmFest-2024.png" alt="Winner - YETI FilmFest - 2024"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-LA-Under-the-Stars-Film-Festival-2022.png" alt="Winner - LA Under the Stars Film Festival - 2022"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Chicago-Indie-Film-Awards-2021.png" alt="Winner - Chicago Indie Film Awards - 2021"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-World-Film-Carnival-Singapore-2021.png" alt="Winner - World Film Carnival - Singapore - 2021"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Feel-The-Reel-International-Film-Festival-2021.png" alt="Winner - Feel The Reel International Film Festival - 2021"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-Tagore-International-Film-Festival-2021.png" alt="Winner - Tagore International Film Festival - 2021"></div>
-                        <div class="award-badge"><img src="static/images/awards/Winner-LWIFF-Lonely-Wolf-2022.png" alt="Winner - LWIFF Lonely Wolf - 2022"></div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Portfolio Grid Section -->
-            <section class="portfolio-section" id="portfolio">
-                <div class="portfolio-container">
-                    <h2 class="section-heading">So many stories told, and so many yet to tell.</h2>
-                    
-                    <div class="portfolio-grid">
-                        <a href="portfolios/digital-art.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/colorstudy.jpg" alt="Digital Art">
-                            </div>
-                            <h3 class="portfolio-title">Digital Art</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Design</span>
-                            </div>
-                        </a>
-                        
-                        <a href="portfolios/the-wild-hunt.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/wildhunt.jpg" alt="The Wild Hunt">
-                            </div>
-                            <h3 class="portfolio-title">The Wild Hunt</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Writing</span>
-                            </div>
-                        </a>
-                        
-                        <a href="portfolios/internal-corporate-videos.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/ypo.jpg" alt="Internal Corporate Videos">
-                            </div>
-                            <h3 class="portfolio-title">Internal Corporate Videos</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Editing &amp; Post-Production</span>
-                            </div>
-                        </a>
-                        
-                        <a href="https://reelkpop.com" class="portfolio-card" target="_blank" rel="noopener noreferrer">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/reelkpop.jpg" alt="Reel K-Pop">
-                            </div>
-                            <h3 class="portfolio-title">Reel K-Pop</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Writing</span>
-                            </div>
-                        </a>
-                        
-                        <a href="portfolios/memories-of-camille.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/memoriesofcamille.jpg" alt="Memories of Camille">
-                            </div>
-                            <h3 class="portfolio-title">Memories of Camille</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Editing &amp; Post</span>
-                            </div>
-                        </a>
-                        
-                        <a href="portfolios/your-touch.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/yourtouch.jpg" alt="Your Touch">
-                            </div>
-                            <h3 class="portfolio-title">Your Touch</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Pre-Production &amp; Production</span>
-                            </div>
-                        </a>
-                        
-                        <a href="portfolios/the-disappearance-of-miss-scott.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/hazelscott.jpg" alt="The Disappearance of Miss Scott">
-                            </div>
-                            <h3 class="portfolio-title">The Disappearance of Miss Scott</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Pre-Production &amp; Production</span>
-                            </div>
-                        </a>
-                        
-                        <a href="portfolios/the-measure-of-ones-worth.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/measure.jpg" alt="The Measure of One's Worth">
-                            </div>
-                            <h3 class="portfolio-title">The Measure of One's Worth</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Editing &amp; Post-Production</span>
-                            </div>
-                        </a>
-                        
-                        <a href="portfolios/phases-of-the-moon.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/phases.jpg" alt="Phases of the Moon">
-                            </div>
-                            <h3 class="portfolio-title">Phases of the Moon</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Writing</span>
-                            </div>
-                        </a>
-                        
-                        <a href="portfolios/della.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/della.jpg" alt="Della">
-                            </div>
-                            <h3 class="portfolio-title">Della</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Writing</span>
-                            </div>
-                        </a>
-                        
-                        <a href="portfolios/life.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/life.jpg" alt="LIFE.">
-                            </div>
-                            <h3 class="portfolio-title">LIFE.</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Directing</span>
-                                <span class="portfolio-category">Editing &amp; Post</span>
-                                <span class="portfolio-category">Pre-Production &amp; Production</span>
-                                <span class="portfolio-category">Writing</span>
-                            </div>
-                        </a>
-                        
-                        <a href="portfolios/say-yes-to-the-dress-america.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/sayyestothedressamerica.jpg" alt="Say Yes To The Dress: America">
-                            </div>
-                            <h3 class="portfolio-title">Say Yes To The Dress: America</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Pre-Production &amp; Production</span>
-                            </div>
-                        </a>
-                        
-                        <a href="portfolios/how-the-states-got-their-shapes.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/states.jpg" alt="How The States Got Their Shapes">
-                            </div>
-                            <h3 class="portfolio-title">How The States Got Their Shapes</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Appearances</span>
-                            </div>
-                        </a>
-                        
-                        <a href="portfolios/modern-marvels.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/modernmarvels.jpg" alt="Modern Marvels">
-                            </div>
-                            <h3 class="portfolio-title">Modern Marvels</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Appearances</span>
-                            </div>
-                        </a>
-                        
-                        <a href="portfolios/kindergeist-podcast.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/kindergeist.jpg" alt="Kindergeist Podcast">
-                            </div>
-                            <h3 class="portfolio-title">Kindergeist Podcast</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Appearances</span>
-                            </div>
-                        </a>
-                        
-                        <a href="portfolios/the-spiral.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/spiral.jpg" alt="The Spiral">
-                            </div>
-                            <h3 class="portfolio-title">The Spiral</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Directing</span>
-                                <span class="portfolio-category">Editing &amp; Post-Production</span>
-                                <span class="portfolio-category">Writing</span>
-                            </div>
-                        </a>
-                        
-                        <a href="portfolios/break-me.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/breakme.jpg" alt="Break Me">
-                            </div>
-                            <h3 class="portfolio-title">Break Me</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Editing &amp; Post-Production</span>
-                            </div>
-                        </a>
-                        
-                        <a href="portfolios/black-ocean.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/blackocean.jpg" alt="Black Ocean">
-                            </div>
-                            <h3 class="portfolio-title">Black Ocean</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Writing</span>
-                            </div>
-                        </a>
-                        
-                        <a href="portfolios/say-yes-to-the-dress.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/sayyestothedress.jpg" alt="Say Yes To The Dress">
-                            </div>
-                            <h3 class="portfolio-title">Say Yes To The Dress</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Editing &amp; Post-Production</span>
-                            </div>
-                        </a>
-                        
-                        <a href="portfolios/safe-smart-dating.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/safesmartdating.jpg" alt="Safe Smart Dating">
-                            </div>
-                            <h3 class="portfolio-title">Safe Smart Dating</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Editing &amp; Post-Production</span>
-                            </div>
-                        </a>
-                        
-                        <a href="portfolios/mute.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/mute.jpg" alt="Mute">
-                            </div>
-                            <h3 class="portfolio-title">Mute</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Pre-Production &amp; Production</span>
-                            </div>
-                        </a>
-                        
-                        <a href="portfolios/closer-to-truth.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/closertotruth.jpg" alt="Closer to Truth">
-                            </div>
-                            <h3 class="portfolio-title">Closer to Truth</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Editing &amp; Post-Production</span>
-                            </div>
-                        </a>
-
-                        <a href="portfolios/gold-rush.html" class="portfolio-card">
-                            <div class="portfolio-image">
-                                <img src="static/images/portfolio/goldrush.jpg" alt="Gold Rush the Dirt">
-                            </div>
-                            <h3 class="portfolio-title">Gold Rush: The Dirt</h3>
-                            <div class="portfolio-meta">
-                                <span class="portfolio-category">Editing &amp; Post-Production</span>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Contact/Footer Section -->
-            <section class="contact-footer-section" id="contact">
-                <div class="contact-container">
-                    <div class="contact-row">
-                        <div class="contact-col">
-                            <h2 class="contact-heading">
-                                Let's create something extraordinary together.
-                            </h2>
-                        </div>
-                    </div>
-                    
-                    <div class="footer-info">
-                        <div class="contact-col">
-                            <div class="contact-cta">
-                                <p class="cta-text">Got a project <span class="cta-highlight">in mind?</span></p>
-                                <a href="mailto:francesca.ohop@gmail.com" class="cta-button">Let's Talk</a>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-col">
-                            <div class="social-links">
-                                <a href="https://www.instagram.com/francesca_st_genev13ve/" target="_blank" rel="noopener noreferrer" class="social-link">
-                                    <span class="social-icon">Instagram</span>
-                                    <span class="social-handle">@francesca_st_genev13ve</span>
-                                </a>
-                                <a href="https://www.tiktok.com/@francesca_st_genev13ve" target="_blank" rel="noopener noreferrer" class="social-link">
-                                    <span class="social-icon">TikTok</span>
-                                    <span class="social-handle">@francesca_st_genev13ve</span>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
+        <div class="viscol">
+            <div class="shot r45"><img src="static/images/portfolio/spiral.jpg" alt="A frame from The Spiral, a short film Francesca directed, edited and wrote" width="2000" height="1096" loading="lazy" decoding="async"></div>
         </div>
-    </main>
+    </div>
+</section>
 
-    <!-- Footer -->
-    <footer class="ms-footer">
-        <div class="footer-content">
-            <p>&copy;2024 Francesca O'Hop</p>
-            <p class="footer-dot">.</p>
+<section id="doors" class="band lt" style="padding:120px var(--pad) 140px" aria-labelledby="doors-h">
+    <div class="wrap" style="padding:0;max-width:1280px">
+        <h2 id="doors-h" class="h2" style="margin-bottom:56px">What do you need?</h2>
+        <div class="tiles">
+            <a class="tile tile-video" href="video.html">
+                <div class="kind">Video editing</div>
+                <div class="t">Cuts that hold attention.</div>
+                <div class="d">Editing for brands, creators and podcasts, delivered on a schedule you can count on. Edits from $200, retainers from $1,200 a month.</div>
+                <div class="go">See formats and pricing</div>
+                <div class="pic"><div class="drift"><img src="static/images/portfolio/goldrush.jpg" alt="A frame from Gold Rush: The Dirt, which Francesca edited" width="1120" height="454" loading="lazy" decoding="async"></div></div>
+            </a>
+            <a class="tile tile-web" href="web.html">
+                <div class="kind">Websites</div>
+                <div class="t">A site that works as hard as you do.</div>
+                <div class="d">Built, launched and kept up to date, so you never wait on a developer. Sites from $3,000.</div>
+                <div class="go">See packages and pricing</div>
+                <div class="pic"><div class="drift"><img src="static/images/sites/portfolio-desktop.jpg" alt="Francesca's own portfolio website on a desktop screen" width="1280" height="800" loading="lazy" decoding="async"></div></div>
+            </a>
+            <a class="tile tile-family" href="family.html">
+                <div class="txt">
+                    <div class="kind">Family films</div>
+                    <div class="t">The moments you keep, made into a film.</div>
+                    <div class="d">Send me what you have. A holiday film, a milestone or a tribute, from $1,000.</div>
+                    <div class="go">See how it works</div>
+                </div>
+                <div class="pic"><div class="drift"><img src="static/images/portfolio/memoriesofcamille.jpg" alt="A frame from Memories of Camille, a film Francesca edited" width="1120" height="630" loading="lazy" decoding="async"></div></div>
+            </a>
         </div>
-    </footer>
+    </div>
+</section>
 
-    <script src="static/js/main.js"></script>
-    <script>
-        // Film-inspired loading screen
-        (function() {
-            const filmLoader = document.getElementById('film-loader');
-            const countdownNumber = document.querySelector('.countdown-number');
-            const heroVideo = document.querySelector('.hero-video');
-            
-            let count = 3;
-            let videoLoaded = false;
-            let countdownComplete = false;
-            
-            // 1. Listen for video load
-            if (heroVideo) {
-                heroVideo.addEventListener('loadeddata', function() {
-                    videoLoaded = true;
-                    checkAndRemoveLoader();
-                });
-            }
-            
-            // 2. SAFETY NET: Force load after 2 seconds even if video is slow
-            setTimeout(() => {
-                console.log("Force removing loader due to slow connection");
-                videoLoaded = true; 
-                checkAndRemoveLoader();
-            }, 2500); 
-            
-            // 3. Countdown animation
-            const countdownInterval = setInterval(() => {
-                count--;
-                if (count > 0) {
-                    if(countdownNumber) countdownNumber.textContent = count;
-                } else {
-                    clearInterval(countdownInterval);
-                    countdownComplete = true;
-                    checkAndRemoveLoader();
-                }
-            }, 800);
-            
-            function checkAndRemoveLoader() {
-                if (videoLoaded && countdownComplete) {
-                    if(filmLoader) {
-                        filmLoader.classList.add('fade-out');
-                        setTimeout(() => {
-                            filmLoader.style.display = 'none';
-                        }, 600);
-                    }
-                }
-            }
-        })();
-    </script>
+<section id="work" class="reelwrap pin r6 band dk" aria-labelledby="work-h">
+    <div class="reelstick">
+        <div class="reelhead"><h2 id="work-h" class="h2">Selected work.</h2><p class="rc rc6" aria-hidden="true"></p></div>
+        <div class="reelrow rr6">
+            <a class="rt fo6_0" href="portfolios/the-spiral.html"><div class="frame"><img class="rimg" src="static/images/portfolio/spiral.jpg" alt="A frame from The Spiral" width="2000" height="1096" loading="lazy" decoding="async"></div><div class="rcap"><div class="n">The Spiral</div><div class="r">Directing, editing and writing</div></div></a>
+            <a class="rt fo6_1" href="portfolios/life.html"><div class="frame"><img class="rimg" src="static/images/portfolio/life.jpg" alt="A frame from LIFE." width="2000" height="1333" loading="lazy" decoding="async"></div><div class="rcap"><div class="n">LIFE.</div><div class="r">Directing, editing, writing and production</div></div></a>
+            <a class="rt fo6_2" href="portfolios/memories-of-camille.html"><div class="frame"><img class="rimg" src="static/images/portfolio/memoriesofcamille.jpg" alt="A frame from Memories of Camille" width="1120" height="630" loading="lazy" decoding="async"></div><div class="rcap"><div class="n">Memories of Camille</div><div class="r">Editing and post-production</div></div></a>
+            <a class="rt fo6_3" href="portfolios/break-me.html"><div class="frame"><img class="rimg" src="static/images/portfolio/breakme.jpg" alt="A frame from Break Me" width="1120" height="630" loading="lazy" decoding="async"></div><div class="rcap"><div class="n">Break Me</div><div class="r">Editing and post-production</div></div></a>
+            <a class="rt fo6_4" href="portfolios/the-wild-hunt.html"><div class="frame"><img class="rimg" src="static/images/portfolio/wildhunt.jpg" alt="Poster for The Wild Hunt" width="2000" height="2963" loading="lazy" decoding="async"></div><div class="rcap"><div class="n">The Wild Hunt</div><div class="r">Writing</div></div></a>
+            <a class="rt fo6_5" href="https://reelkpop.com" target="_blank" rel="noopener noreferrer"><div class="frame"><img class="rimg" src="static/images/portfolio/reelkpop.jpg" alt="Reel K-Pop, a K-Pop media site Francesca writes for" width="1120" height="630" loading="lazy" decoding="async"></div><div class="rcap"><div class="n">Reel K-Pop</div><div class="r">Writing</div></div></a>
+        </div>
+    </div>
+</section>
+
+<section class="recog band dk" aria-labelledby="recog-h">
+    <div class="in">
+        <h2 id="recog-h" class="big">So many stories told, and so many yet to tell.</h2>
+        <p class="sm">Winner at 24 film festivals and awards from 2021 to 2024, including the Los Angeles Film Awards, CLIMAX, the Florence Film Awards and the Big Apple Film Festival.</p>
+        <ul class="laurels">
+            <li><img src="static/images/awards/small/Winner-Los-Angeles-Film-Awards-2022.png" alt="Winner, Los Angeles Film Awards, 2022" width="360" height="239" loading="lazy" style="filter:invert(1)"></li>
+            <li><img src="static/images/awards/small/Winner-C-L-I-M-A-X-2022.png" alt="Winner, CLIMAX, 2022" width="360" height="239" loading="lazy" style="filter:invert(1)"></li>
+            <li><img src="static/images/awards/small/Winner-Florence-Film-Awards-2022.png" alt="Winner, Florence Film Awards, 2022" width="360" height="239" loading="lazy" style="filter:invert(1)"></li>
+            <li><img src="static/images/awards/small/Winner-Big-Apple-Film-Festival-and-Screenplay-Competition-2024.png" alt="Winner, Big Apple Film Festival and Screenplay Competition, 2024" width="360" height="239" loading="lazy" style="filter:invert(1)"></li>
+            <li><img src="static/images/awards/small/Winner-Chicago-Indie-Film-Awards-2021.png" alt="Winner, Chicago Indie Film Awards, 2021" width="360" height="239" loading="lazy" style="filter:invert(1)"></li>
+            <li><img src="static/images/awards/small/Winner-Tagore-International-Film-Festival-2022.png" alt="Winner, Tagore International Film Festival, 2022" width="360" height="239" loading="lazy" style="filter:invert(1)"></li>
+        </ul>
+        <p class="sm"><a class="lnk" href="cv.html" style="color:#f5f5f7">See every project and award on the CV</a></p>
+    </div>
+</section>
+
+<section id="contact" class="contact band lt" aria-labelledby="contact-h">
+    <h2 id="contact-h" class="big">Let's make something.</h2>
+    <p class="lede">Tell me what you have in mind. I reply within one business day.</p>
+    <div class="row-btns">
+        <a class="pill" href="mailto:francesca.ohop@gmail.com?subject=Project%20inquiry%20(main%20site)">Email me</a>
+        <span class="addr"><a href="mailto:francesca.ohop@gmail.com">francesca.ohop@gmail.com</a></span>
+    </div>
+</section>
+</main>
+
+<footer class="ftr lt">
+    <div class="in">
+        <span>© <span data-year>2026</span> Francesca O'Hop. New York.</span>
+        <span class="links">
+            <a href="video.html">Video</a>
+            <a href="web.html">Websites</a>
+            <a href="family.html">Family films</a>
+            <a href="cv.html">CV</a>
+            <a href="#contact">Contact</a>
+            <a href="mailto:francesca.ohop@gmail.com">francesca.ohop@gmail.com</a>
+            <a href="https://www.instagram.com/francesca_st_genev13ve/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.tiktok.com/@francesca_st_genev13ve" target="_blank" rel="noopener noreferrer">TikTok</a>
+        </span>
+    </div>
+</footer>
+
+<script src="static/js/site.js" defer></script>
 </body>
 </html>
